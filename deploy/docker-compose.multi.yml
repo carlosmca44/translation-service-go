@@ -1,0 +1,40 @@
+services:
+  translation-service:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    deploy:
+      replicas: 3
+      restart_policy:
+        condition: unless-stopped
+    environment:
+      - PROVIDER=openrouter
+      - MODEL=tencent/hy3-preview:free
+      - API_KEY=${OPENROUTER_API_KEY}
+      - TIMEOUT=60s
+      - LOG_LEVEL=info
+      - LOG_FORMAT=json
+      - RATE_LIMIT_RPS=10
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-T3", "--spider", "http://localhost:5678/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 2s
+    networks:
+      - translation-net
+
+  lb:
+    image: nginx:alpine
+    ports:
+      - "5678:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+    depends_on:
+      - translation-service
+    networks:
+      - translation-net
+
+networks:
+  translation-net:
+    driver: bridge

@@ -1,0 +1,10 @@
+github.com/davecgh/go-spew v1.1.1 h1:6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d
+github.com/davecgh/go-spew v1.1.1/go.mod h1:bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc
+github.com/google/uuid v1.6.0 h1:d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed
+github.com/google/uuid v1.6.0/go.mod h1:73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e
+github.com/pmezard/go-difflib v1.0.0 h1:de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0
+github.com/pmezard/go-difflib v1.0.0/go.mod h1:74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2
+github.com/stretchr/testify v1.9.0 h1:ee5d4f73cb689b1b5432c6908a189f9fbdb172507c49c32dbdf79b239ea9b8e0
+github.com/stretchr/testify v1.9.0/go.mod h1:c0a648a037da54a6b02e8a811b1d3917d49dc4e1841cd756f28f0c4f1593933c
+gopkg.in/yaml.v3 v3.0.1 h1:aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015
+gopkg.in/yaml.v3 v3.0.1/go.mod h1:21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939
