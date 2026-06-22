@@ -5,6 +5,12 @@ Todos los cambios notables en este proyecto se documentarán aquí.
 El formato está basado en [Keep a Changelog](https://keepachangelog.com/es/1.1.0/),
 y este proyecto adhiere a [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Añadido
+
+- **`AGENTS.md`**: Directrices para agentes de IA con metodología de trabajo, convenciones de código, requisitos de tests y procedimientos para tareas comunes.
+
 ## [1.0.0] — 2026-06-19
 
 ### ✅ Proyecto Inicial — MVP + Multi-Proveedor + Hardening + Multi-Instancia
